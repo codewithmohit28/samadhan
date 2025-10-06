@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samadhan: Unified IT Portal</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Load Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen">
+
+    <!-- NEW INTERACTIVE NAVBAR (Handles Logged-In/Out State) -->
+    <header class="bg-white sticky top-0 z-10 border-b border-gray-200 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+            
+            <!-- Logo/Title -->
+            <h1 class="text-xl sm:text-2xl font-extrabold text-gray-900 flex-shrink-0 cursor-pointer" onclick="navigate('landing')">
+                <span class="text-gray-900">Samadhan</span>
+            </h1>
+
+            <!-- Navigation Links (Centered) -->
+            <nav id="nav-links" class="hidden lg:flex flex-grow justify-center space-x-4 ml-8">
+                <!-- Links injected by JS based on login state -->
+            </nav>
+
+            <!-- Action Buttons (Right) -->
+            <div id="nav-actions" class="flex items-center space-x-3 flex-shrink-0">
+                <!-- Actions injected by JS based on login state -->
+            </div>
+        </div>
+    </header>
+    <!-- END NEW INTERACTIVE NAVBAR -->
+
+    <!-- Main Content Area -->
+    <div id="app-container" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Content will be injected here -->
+    </div>
+
+    <!-- Hidden Modals/Toast for Alerts (as alerts() are forbidden) -->
+    <div id="message-toast" class="fixed bottom-4 right-4 bg-gray-900 text-white p-4 rounded-lg shadow-xl hidden transition-opacity duration-300 z-50">
+        <!-- Toast messages go here -->
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
